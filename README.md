@@ -1,7 +1,6 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&text=fmt.Println(%22Hello,%20I'm%20soowia%22)&fontSize=30&fontColor=a970ff&stroke=a970ff&strokeWidth=2" />
-</p>
----
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A970FF&center=true&vCenter=true&width=500&lines=soowia;defer+fmt.Println(%22Bye%22);while+True:+code();Loading+Computer+Science..." alt="Typing SVG" />
+</div>
 ## 🛠️ Стек технологий и инструменты
 
 ### 🖥️ Языки программирования
