@@ -17,11 +17,3 @@
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
----
-## 📊 Моя статистика на GitHub
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=soowia&theme=react-dark&bg_color=0d1117&color=a970ff&line=a970ff&point=ffffff&area=true&hide_border=true" alt="soowia's activity graph" />
-</p>
-
----
