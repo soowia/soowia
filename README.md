@@ -18,3 +18,11 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
+## 📊 Моя статистика на GitHub
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=soowia&show_icons=true&theme=radical&rank_icon=github" alt="soowia's GitHub Stats" height="190" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soowia&layout=compact&theme=radical" alt="Top Languages" height="190" />
+</div>
+
+---
