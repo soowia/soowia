@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=A970FF&height=180&section=header&text=soowia&fontSize=50&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&text=fmt.Println(%22Hello,%20I'm%20soowia%22)&fontSize=30&fontColor=a970ff&stroke=a970ff&strokeWidth=2" />
 </p>
-
 ---
 ## 🛠️ Стек технологий и инструменты
 
