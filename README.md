@@ -1,5 +1,5 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A970FF&center=true&vCenter=true&width=500&lines=Привет!+Я+soowia;Backend+Developer;Изучаю+Python+и+Go" alt="Typing SVG" />
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=A970FF&height=180&section=header&text=soowia&fontSize=50&fontColor=ffffff" />
+</p>
 
 ---
