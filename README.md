@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A970FF&center=true&vCenter=true&width=500&lines=soowia;defer+fmt.Println(%22Bye%22);while+True:+code();Loading+Computer+Science..." alt="Typing SVG" />
 </div>
-## 🛠️ Стек технологий и инструменты
+
 
 ### 🖥️ Языки программирования
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
